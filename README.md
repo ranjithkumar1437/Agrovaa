@@ -1,55 +1,77 @@
-# MandiMitra AI
+# 🌾 MandiMitra AI
 
-**"Every Farmer's Voice. Every Fair Price."**
+### Every Farmer's Voice. Every Fair Price.
 
-MandiMitra AI is an India-first, voice-first agricultural market companion designed for small and marginal farmers. It helps answer one practical question: **"Is this trader's offer fair, and what will I actually receive?"**
+**An AI-Powered, Multilingual Agricultural Market Companion for Indian Farmers**
 
-## Key Principles
-- **Zero fabricated prices**: Every external price or MSP figure carries a strict freshness/provenance status (`LIVE`, `CACHED`, `STALE`, `SAMPLE`, `UNAVAILABLE`). Missing data shows `UNAVAILABLE`, never a guessed number.
-- **Deterministic decimal-safe math**: All currency and unit conversions (`kg`, `quintal`, `tonne`, `bag`, `khandi`) use `decimal.js` with `ROUND_HALF_UP` paise-level accounting. Local bag/khandi weights are never assumed.
-- **Confirm before calculating**: Spoken or typed numbers, units, and deductions are displayed in an editable confirmation card and explicitly confirmed before calculation.
-- **Farmer stays in control**: Comparisons against Agmarknet mandi rates and Government of India MSP never tell the farmer to accept or reject an offer; MSP is always labeled as a government reference/procurement price, not a guaranteed local selling price.
-- **Privacy & guest-first**: Works with zero login, stores no raw voice audio, keeps all API keys on the server, and includes a one-tap **Delete My Data** control.
+MandiMitra AI is an India-first, voice-first agricultural market companion designed to help small and marginal farmers make informed crop-selling decisions.
 
-## Monorepo Structure
-```text
-mandimitra-ai 2/
-├── client/        # React 19 + Vite + Tailwind v4 + Lucide PWA (te / hi / en)
-├── server/        # Express API, 6-tool orchestrating agent, Agmarknet & MSP providers
-├── shared/        # Shared Zod schemas, decimal-safe calculator, multilingual parser, security helpers
-├── data/          # Curated official msp.json + 36 multilingual parser evaluation fixtures
-├── tests/         # Vitest unit, integration, React UI, offline/demo, and security test suites
-└── docs/          # Testing report, deployment guide, security checklist, and 3-minute demo script
-```
+It helps farmers understand mandi prices, compare trader offers, explore Minimum Support Prices (MSP), and calculate the actual value of their agricultural produce through a simple multilingual interface.
 
-## Quick Start
-```powershell
-# 1. Install dependencies
-npm install
+---
 
-# 2. Configure environment (optional; guest mode & deterministic parser/calculator work with empty keys)
-Copy-Item .env.example .env
+## 🌟 About the Project
 
-# 3. Typecheck, build all workspaces, and run tests
-npm run typecheck
-npm run build
-npm test
+Farmers often face difficulties accessing reliable market information, understanding government support prices, and deciding whether a trader's offer is fair.
 
-# 4. Run parser evaluation across 36 te/hi/en/mixed fixtures
-npm run eval:parser
+MandiMitra AI brings essential agricultural assistance into one platform using artificial intelligence, voice technology, and multilingual support.
 
-# 5. Start backend and frontend dev servers
-npm run dev:server   # http://localhost:4000
-npm run dev:client   # http://localhost:5173
-```
+Our goal is simple:
 
-## Updating Curated MSP Data
-```powershell
-npm run msp:update -- --crop "Paddy" --season "Kharif 2026-27" --price 2441 --title "CCEA MSP Kharif 2026-27" --url "https://desagri.gov.in/document-category/minimum-support-prices/" --effectiveDate 2026-10-01
-```
+**Help every farmer understand the value of their crops and make informed selling decisions.**
 
-## Documentation
-- [Testing Report](docs/testing-report.md)
-- [Deployment Guide](docs/deployment.md)
-- [Security Checklist](docs/security-checklist.md)
-- [3-Minute Demo Script](docs/demo-script.md)
+## 🎯 Problem Statement
+
+- Farmers often struggle to access reliable mandi market prices.
+- Understanding Minimum Support Price (MSP) can be difficult.
+- Farmers may not know whether a trader's offered price is fair.
+- Language barriers make digital agricultural services difficult to access.
+- Manual calculations of crop quantities, deductions, and selling prices can cause confusion.
+- Farmers need simple, accessible, and trustworthy agricultural assistance.
+
+## 💡 Our Solution
+
+MandiMitra AI provides an intelligent agricultural companion that helps farmers:
+
+- Access available mandi price information.
+- Understand MSP reference prices.
+- Calculate crop transaction values.
+- Compare trader offers with available market references.
+- Interact through voice and text.
+- Use the application in Telugu, Hindi, and English.
+- Access guest mode and offline-friendly features.
+
+## 🚀 Key Features
+
+### 🗣️ 1. Multilingual Voice Assistant
+- Voice-based interaction.
+- Text-based farmer queries.
+- Telugu, Hindi, and English support.
+- Speech recognition and speech output through supported voice adapters.
+
+### 📊 2. Mandi Market Prices
+- Access available agricultural market price information.
+- View market-price data with freshness and source-status indicators.
+- Distinguish live, cached, stale, sample, and unavailable information.
+
+### 🌾 3. Minimum Support Price (MSP)
+- Explore supported crop MSP information.
+- Understand government reference prices.
+- View available MSP data and its status.
+
+### 💰 4. Smart Crop Price Calculator
+- Enter crop and quantity details.
+- Select supported measurement units.
+- Enter trader-offered prices.
+- Calculate transaction values.
+- Review deductions and calculations before confirmation.
+
+### ⚖️ 5. Fair Price Evaluation
+- Compare trader offers against available mandi and MSP references.
+- Understand estimated transaction values.
+- Keep farmers in control of their selling decisions.
+
+### 📜 6. Transaction History
+- Review previously evaluated transactions.
+- Access saved calculation information.
+- Manage stored
