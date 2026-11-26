@@ -1,0 +1,224 @@
+{
+  "version": "2026.11.1",
+  "updatedAt": "2026-11-26T15:00:00Z",
+  "entries": [
+    {
+      "crop": "Paddy",
+      "varietyNote": "Common (Grade A: ₹2,461/qtl)",
+      "season": "Kharif 2026-27",
+      "marketingYear": "2026-27",
+      "pricePerQuintal": 2441,
+      "notificationTitle": "Cabinet Committee on Economic Affairs (CCEA) MSP for Kharif Crops 2026-27",
+      "url": "https://desagri.gov.in/document-category/minimum-support-prices/",
+      "effectiveDate": "2026-10-01",
+      "lastVerifiedOn": "2026-11-26"
+    },
+    {
+      "crop": "Cotton",
+      "varietyNote": "Medium Staple (Long Staple: ₹8,667/qtl)",
+      "season": "Kharif 2026-27",
+      "marketingYear": "2026-27",
+      "pricePerQuintal": 8267,
+      "notificationTitle": "Cabinet Committee on Economic Affairs (CCEA) MSP for Kharif Crops 2026-27",
+      "url": "https://desagri.gov.in/document-category/minimum-support-prices/",
+      "effectiveDate": "2026-10-01",
+      "lastVerifiedOn": "2026-11-26"
+    },
+    {
+      "crop": "Maize",
+      "season": "Kharif 2026-27",
+      "marketingYear": "2026-27",
+      "pricePerQuintal": 2410,
+      "notificationTitle": "Cabinet Committee on Economic Affairs (CCEA) MSP for Kharif Crops 2026-27",
+      "url": "https://desagri.gov.in/document-category/minimum-support-prices/",
+      "effectiveDate": "2026-10-01",
+      "lastVerifiedOn": "2026-11-26"
+    },
+    {
+      "crop": "Groundnut",
+      "season": "Kharif 2026-27",
+      "marketingYear": "2026-27",
+      "pricePerQuintal": 7517,
+      "notificationTitle": "Cabinet Committee on Economic Affairs (CCEA) MSP for Kharif Crops 2026-27",
+      "url": "https://desagri.gov.in/document-category/minimum-support-prices/",
+      "effectiveDate": "2026-10-01",
+      "lastVerifiedOn": "2026-11-26"
+    },
+    {
+      "crop": "Soybean",
+      "varietyNote": "Yellow",
+      "season": "Kharif 2026-27",
+      "marketingYear": "2026-27",
+      "pricePerQuintal": 5708,
+      "notificationTitle": "Cabinet Committee on Economic Affairs (CCEA) MSP for Kharif Crops 2026-27",
+      "url": "https://desagri.gov.in/document-category/minimum-support-prices/",
+      "effectiveDate": "2026-10-01",
+      "lastVerifiedOn": "2026-11-26"
+    },
+    {
+      "crop": "Green Gram (Moong)",
+      "season": "Kharif 2026-27",
+      "marketingYear": "2026-27",
+      "pricePerQuintal": 8780,
+      "notificationTitle": "Cabinet Committee on Economic Affairs (CCEA) MSP for Kharif Crops 2026-27",
+      "url": "https://desagri.gov.in/document-category/minimum-support-prices/",
+      "effectiveDate": "2026-10-01",
+      "lastVerifiedOn": "2026-11-26"
+    },
+    {
+      "crop": "Black Gram (Urad)",
+      "season": "Kharif 2026-27",
+      "marketingYear": "2026-27",
+      "pricePerQuintal": 8200,
+      "notificationTitle": "Cabinet Committee on Economic Affairs (CCEA) MSP for Kharif Crops 2026-27",
+      "url": "https://desagri.gov.in/document-category/minimum-support-prices/",
+      "effectiveDate": "2026-10-01",
+      "lastVerifiedOn": "2026-11-26"
+    },
+    {
+      "crop": "Paddy",
+      "varietyNote": "Common (Grade A: ₹2,389/qtl)",
+      "season": "Kharif 2025-26",
+      "marketingYear": "2025-26",
+      "pricePerQuintal": 2369,
+      "notificationTitle": "CCEA Approval of MSP for Kharif Crops for Marketing Season 2025-26",
+      "url": "https://desagri.gov.in/document-category/minimum-support-prices/",
+      "effectiveDate": "2025-10-01",
+      "lastVerifiedOn": "2026-11-26"
+    },
+    {
+      "crop": "Cotton",
+      "varietyNote": "Medium Staple (Long Staple: ₹8,110/qtl)",
+      "season": "Kharif 2025-26",
+      "marketingYear": "2025-26",
+      "pricePerQuintal": 7710,
+      "notificationTitle": "CCEA Approval of MSP for Kharif Crops for Marketing Season 2025-26",
+      "url": "https://desagri.gov.in/document-category/minimum-support-prices/",
+      "effectiveDate": "2025-10-01",
+      "lastVerifiedOn": "2026-11-26"
+    },
+    {
+      "crop": "Maize",
+      "season": "Kharif 2025-26",
+      "marketingYear": "2025-26",
+      "pricePerQuintal": 2400,
+      "notificationTitle": "CCEA Approval of MSP for Kharif Crops for Marketing Season 2025-26",
+      "url": "https://desagri.gov.in/document-category/minimum-support-prices/",
+      "effectiveDate": "2025-10-01",
+      "lastVerifiedOn": "2026-11-26"
+    },
+    {
+      "crop": "Red Gram (Tur)",
+      "season": "Kharif 2025-26",
+      "marketingYear": "2025-26",
+      "pricePerQuintal": 8000,
+      "notificationTitle": "CCEA Approval of MSP for Kharif Crops for Marketing Season 2025-26",
+      "url": "https://desagri.gov.in/document-category/minimum-support-prices/",
+      "effectiveDate": "2025-10-01",
+      "lastVerifiedOn": "2026-11-26"
+    },
+    {
+      "crop": "Groundnut",
+      "season": "Kharif 2025-26",
+      "marketingYear": "2025-26",
+      "pricePerQuintal": 7263,
+      "notificationTitle": "CCEA Approval of MSP for Kharif Crops for Marketing Season 2025-26",
+      "url": "https://desagri.gov.in/document-category/minimum-support-prices/",
+      "effectiveDate": "2025-10-01",
+      "lastVerifiedOn": "2026-11-26"
+    },
+    {
+      "crop": "Soybean",
+      "varietyNote": "Yellow",
+      "season": "Kharif 2025-26",
+      "marketingYear": "2025-26",
+      "pricePerQuintal": 5328,
+      "notificationTitle": "CCEA Approval of MSP for Kharif Crops for Marketing Season 2025-26",
+      "url": "https://desagri.gov.in/document-category/minimum-support-prices/",
+      "effectiveDate": "2025-10-01",
+      "lastVerifiedOn": "2026-11-26"
+    },
+    {
+      "crop": "Green Gram (Moong)",
+      "season": "Kharif 2025-26",
+      "marketingYear": "2025-26",
+      "pricePerQuintal": 8768,
+      "notificationTitle": "CCEA Approval of MSP for Kharif Crops for Marketing Season 2025-26",
+      "url": "https://desagri.gov.in/document-category/minimum-support-prices/",
+      "effectiveDate": "2025-10-01",
+      "lastVerifiedOn": "2026-11-26"
+    },
+    {
+      "crop": "Black Gram (Urad)",
+      "season": "Kharif 2025-26",
+      "marketingYear": "2025-26",
+      "pricePerQuintal": 7800,
+      "notificationTitle": "CCEA Approval of MSP for Kharif Crops for Marketing Season 2025-26",
+      "url": "https://desagri.gov.in/document-category/minimum-support-prices/",
+      "effectiveDate": "2025-10-01",
+      "lastVerifiedOn": "2026-11-26"
+    },
+    {
+      "crop": "Wheat",
+      "season": "Rabi 2026-27",
+      "marketingYear": "2026-27",
+      "pricePerQuintal": 2585,
+      "notificationTitle": "CCEA Approval of MSP for Rabi Crops for Marketing Season 2026-27",
+      "url": "https://desagri.gov.in/document-category/minimum-support-prices/",
+      "effectiveDate": "2026-04-01",
+      "lastVerifiedOn": "2026-11-26"
+    },
+    {
+      "crop": "Bengal Gram (Chana)",
+      "season": "Rabi 2026-27",
+      "marketingYear": "2026-27",
+      "pricePerQuintal": 5875,
+      "notificationTitle": "CCEA Approval of MSP for Rabi Crops for Marketing Season 2026-27",
+      "url": "https://desagri.gov.in/document-category/minimum-support-prices/",
+      "effectiveDate": "2026-04-01",
+      "lastVerifiedOn": "2026-11-26"
+    },
+    {
+      "crop": "Mustard",
+      "varietyNote": "Rapeseed & Mustard",
+      "season": "Rabi 2026-27",
+      "marketingYear": "2026-27",
+      "pricePerQuintal": 6200,
+      "notificationTitle": "CCEA Approval of MSP for Rabi Crops for Marketing Season 2026-27",
+      "url": "https://desagri.gov.in/document-category/minimum-support-prices/",
+      "effectiveDate": "2026-04-01",
+      "lastVerifiedOn": "2026-11-26"
+    },
+    {
+      "crop": "Wheat",
+      "season": "Rabi 2027-28",
+      "marketingYear": "2027-28",
+      "pricePerQuintal": 2610,
+      "notificationTitle": "CCEA Approval of MSP for Rabi Crops for Marketing Season 2027-28 (Sep 30, 2026)",
+      "url": "https://www.pib.gov.in/",
+      "effectiveDate": "2027-04-01",
+      "lastVerifiedOn": "2026-11-26"
+    },
+    {
+      "crop": "Bengal Gram (Chana)",
+      "season": "Rabi 2027-28",
+      "marketingYear": "2027-28",
+      "pricePerQuintal": 5958,
+      "notificationTitle": "CCEA Approval of MSP for Rabi Crops for Marketing Season 2027-28 (Sep 30, 2026)",
+      "url": "https://www.pib.gov.in/",
+      "effectiveDate": "2027-04-01",
+      "lastVerifiedOn": "2026-11-26"
+    },
+    {
+      "crop": "Mustard",
+      "varietyNote": "Rapeseed & Mustard",
+      "season": "Rabi 2027-28",
+      "marketingYear": "2027-28",
+      "pricePerQuintal": 6613,
+      "notificationTitle": "CCEA Approval of MSP for Rabi Crops for Marketing Season 2027-28 (Sep 30, 2026)",
+      "url": "https://www.pib.gov.in/",
+      "effectiveDate": "2027-04-01",
+      "lastVerifiedOn": "2026-11-26"
+    }
+  ]
+}

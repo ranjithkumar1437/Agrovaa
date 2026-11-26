@@ -1,0 +1,17 @@
+{
+  "name": "MandiMitra AI",
+  "short_name": "MandiMitra",
+  "description": "Every Farmer's Voice. Every Fair Price.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#15803d",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
