@@ -1,12 +1,14 @@
-# 🌾 MandiMitra AI
+# 🌾 AGROVIA
 
 ### Every Farmer's Voice. Every Fair Price.
 
-**An AI-Powered, Multilingual Agricultural Market Companion for Indian Farmers**
+**An AI-Powered, Multilingual Agricultural Market Intelligence Platform for Indian Farmers**
 
-MandiMitra AI is an India-first, voice-first agricultural market companion designed to help small and marginal farmers make informed crop-selling decisions.
+AGROVIA is an India-first, voice-first agricultural market companion designed for small and marginal farmers. It helps answer one practical question:
 
-It helps farmers understand mandi prices, compare trader offers, explore Minimum Support Prices (MSP), and calculate the actual value of their agricultural produce through a simple multilingual interface.
+**"Is this trader's offer fair, and what will I actually receive?"**
+
+The platform helps farmers understand mandi prices, compare trader offers, explore Minimum Support Prices (MSP), and calculate the actual value of their agricultural produce through a simple multilingual interface.
 
 ---
 
@@ -14,7 +16,7 @@ It helps farmers understand mandi prices, compare trader offers, explore Minimum
 
 Farmers often face difficulties accessing reliable market information, understanding government support prices, and deciding whether a trader's offer is fair.
 
-MandiMitra AI brings essential agricultural assistance into one platform using artificial intelligence, voice technology, and multilingual support.
+AGROVIA brings essential agricultural assistance into one platform using artificial intelligence, voice technology, and multilingual support.
 
 Our goal is simple:
 
@@ -31,7 +33,7 @@ Our goal is simple:
 
 ## 💡 Our Solution
 
-MandiMitra AI provides an intelligent agricultural companion that helps farmers:
+AGROVIA provides an intelligent agricultural companion that helps farmers:
 
 - Access available mandi price information.
 - Understand MSP reference prices.
@@ -69,6 +71,7 @@ MandiMitra AI provides an intelligent agricultural companion that helps farmers:
 ### ⚖️ 5. Fair Price Evaluation
 - Compare trader offers against available mandi and MSP references.
 - Understand estimated transaction values.
+- Identify whether an offer is below, at, or above the available MSP reference.
 - Keep farmers in control of their selling decisions.
 
 ### 📜 6. Transaction History
@@ -81,9 +84,10 @@ MandiMitra AI provides an intelligent agricultural companion that helps farmers:
 - User login.
 - Remember-me functionality.
 - Guest access.
-- Secure backend authentication.
+- Backend authentication.
 
 ### 🌐 8. Multilingual Interface
+
 Supported languages:
 - Telugu
 - Hindi
@@ -120,13 +124,14 @@ Supported languages:
 | Testing | Vitest |
 | Data Storage | IndexedDB, Local Storage |
 | Package Management | npm |
+| Containerization | Docker |
 
 ---
 
 ## 🏗️ Project Architecture
 
 ```text
-MandiMitra-AI/
+AGROVIA/
 │
 ├── client/
 │   ├── public/
@@ -135,9 +140,6 @@ MandiMitra-AI/
 │       │   ├── auth/
 │       │   ├── ConfirmationCard.tsx
 │       │   ├── HistoryView.tsx
-│       │   ├── MandiMitraLogo.tsx
-│       │   ├── MandiPricesView.tsx
-│       │   ├── MspInfoView.tsx
 │       │   ├── ResultsCard.tsx
 │       │   └── SettingsView.tsx
 │       │
@@ -175,8 +177,7 @@ MandiMitra-AI/
 ├── package.json
 ├── package-lock.json
 ├── tsconfig.base.json
-├── vitest.config.ts
-└── README.md
+└── vitest.config.ts
 ```
 
 ---
@@ -188,26 +189,27 @@ MandiMitra-AI/
 - Node.js
 - npm
 - Git
+- Docker Desktop (optional, for containerized deployment)
 
-### Step 1: Clone the repository
+### Step 1: Clone the Repository
 
 ```bash
 git clone https://github.com/ranjithkumar1437/MandiMitra-AI.git
 ```
 
-### Step 2: Open the project directory
+### Step 2: Open the Project Directory
 
 ```bash
 cd MandiMitra-AI
 ```
 
-### Step 3: Install dependencies
+### Step 3: Install Dependencies
 
 ```bash
 npm install
 ```
 
-### Step 4: Configure environment variables
+### Step 4: Configure Environment Variables
 
 Use the example environment file as a reference.
 
@@ -215,16 +217,42 @@ Use the example environment file as a reference.
 copy .env.example .env
 ```
 
-Configure the required environment variables for your local environment. Keep secret API keys out of GitHub.
+Configure the required environment variables for your local environment.
 
-### Step 5: Start development
+**Important:** Keep secret API keys and credentials out of GitHub. Never commit `.env` files.
 
-Use the development scripts available in the root `package.json`.
+### Step 5: Start Development
 
-For the client development server, run:
+Start the backend:
+
+```bash
+npm run dev:server
+```
+
+Start the frontend in a separate terminal:
 
 ```bash
 npm run dev:client
+```
+
+### Docker Setup
+
+If you prefer Docker, use:
+
+```bash
+docker compose up -d --build
+```
+
+Check running containers:
+
+```bash
+docker compose ps
+```
+
+Stop the containers:
+
+```bash
+docker compose down
 ```
 
 ---
@@ -266,7 +294,7 @@ npm run build
 
 We believe every farmer deserves access to understandable agricultural information and fair opportunities in the marketplace.
 
-MandiMitra AI aims to bridge the gap between farmers and agricultural technology through accessible, multilingual, and farmer-focused digital assistance.
+AGROVIA aims to bridge the gap between farmers and agricultural technology through accessible, multilingual, and farmer-focused digital assistance.
 
 **Technology should reach every farmer, understand every language, and support every fair decision.**
 
@@ -278,7 +306,7 @@ MandiMitra AI aims to bridge the gap between farmers and agricultural technology
 
 GitHub: [@ranjithkumar1437](https://github.com/ranjithkumar1437)
 
-Project Repository: [MandiMitra AI](https://github.com/ranjithkumar1437/MandiMitra-AI)
+Project Repository: [AGROVIA](https://github.com/ranjithkumar1437/MandiMitra-AI)
 
 ---
 
@@ -295,7 +323,7 @@ If you like this project:
 
 <div align="center">
 
-# 🌾 MandiMitra AI
+# 🌾 AGROVIA
 
 ### Every Farmer's Voice. Every Fair Price.
 
