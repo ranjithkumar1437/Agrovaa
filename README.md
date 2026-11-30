@@ -1,9 +1,9 @@
 # 🇮🇳 AGROVIA
 ### AI-Powered Multilingual Agricultural Market Intelligence Platform
 
-An AI-powered, voice-first agricultural market companion designed to help Indian farmers access mandi prices, compare trader offers with government MSP references, calculate expected earnings, and make informed agricultural selling decisions.
-
 **"Every Farmer's Voice. Every Fair Price."**
+
+An AI-powered, voice-first agricultural market companion designed to help Indian farmers access mandi prices, compare trader offers with government MSP references, calculate expected earnings, and make informed agricultural selling decisions.
 
 ## 🌟 About the Project
 
@@ -37,39 +37,30 @@ AGROVIA provides a simple agricultural market companion that helps farmers:
 ## 🚀 Key Features
 
 ### 1. Multilingual Voice Assistant
-
 Interact with AGROVIA through voice or text using Telugu, Hindi, and English.
 
 ### 2. Mandi Price Discovery
-
 Access available agricultural commodity prices from different markets through the data.gov.in agricultural market dataset.
 
 ### 3. MSP Comparison
-
 Compare trader offers with curated Government of India Minimum Support Price (MSP) references to understand price differences.
 
 ### 4. Smart Crop Transaction Calculator
-
 Calculate expected earnings based on crop quantity, price per quintal, and applicable deductions.
 
 ### 5. Intelligent Unit Conversion
-
 Support agricultural measurements such as kilograms, quintals, tonnes, bags, and khandi without assuming unknown local weights.
 
 ### 6. AI-Powered Agricultural Assistant
-
 Interact with an orchestrating AI assistant that uses multiple tools to support agricultural market-related queries.
 
 ### 7. Price Freshness and Transparency
-
 Display data statuses such as LIVE, CACHED, STALE, SAMPLE, and UNAVAILABLE to help farmers understand the reliability of market information.
 
 ### 8. Farmer Confirmation System
-
 Spoken or typed information is displayed in an editable confirmation card so farmers can verify details before calculations.
 
 ### 9. Privacy and Guest-First Experience
-
 Works without mandatory login, does not store raw voice audio, keeps API keys on the server, and includes a Delete My Data control.
 
 ## 🛠️ Technology Stack
@@ -173,6 +164,8 @@ Copy-Item .env.example .env
 Configure the required environment variables in the local `.env` file.
 
 Guest mode and deterministic parser/calculator functionality are designed to work with empty API keys.
+
+Never commit your `.env` file or expose API secrets publicly.
 
 ### 5. Typecheck and Build
 
