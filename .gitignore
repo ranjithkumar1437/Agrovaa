@@ -4,6 +4,7 @@ dist/
 .env.local
 coverage/
 *.log
+*.tsbuildinfo
 data/auth-users.local.json
 .opencode/
 check.txt

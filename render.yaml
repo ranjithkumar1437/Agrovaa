@@ -4,7 +4,7 @@ services:
     runtime: node
     plan: free
     region: singapore
-    buildCommand: npm ci --include=dev && npm run build --workspace=shared && npm run build --workspace=server
+    buildCommand: npm ci --include=dev && npx tsc -b --force shared server
     startCommand: node server/dist/server.js
     healthCheckPath: /api/health
     envVars:
