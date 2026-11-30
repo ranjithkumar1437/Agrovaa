@@ -1,6 +1,6 @@
 @echo off
 echo ==========================================
-echo Starting MandiMitra AI with Docker
+echo Starting AGROVIA with Docker
 echo ==========================================
 echo.
 
@@ -29,7 +29,7 @@ docker version
 
 echo.
 echo ==========================================
-echo Starting MandiMitra AI services
+echo Starting AGROVIA services
 echo ==========================================
 echo.
 

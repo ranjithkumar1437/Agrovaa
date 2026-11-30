@@ -318,4 +318,154 @@ describe('AgmarknetMandiPriceProvider & freshness rules', () => {
       await new Promise<void>((resolve) => server.close(() => resolve()));
     }
   });
+
+  it('computes MSP comparison for offer below MSP', async () => {
+    const now = Date.UTC(2026, 10, 26, 12, 0, 0);
+    const mspProvider = new JsonMspProvider({ mspFilePath: MSP_JSON_PATH, nowFn: () => now });
+    const mandiProvider = new AgmarknetMandiPriceProvider({
+      apiKey: 'k',
+      nowFn: () => now,
+      fetchFn: async () =>
+        new Response(
+          JSON.stringify({
+            records: [
+              {
+                state: 'Andhra Pradesh',
+                district: 'Guntur',
+                market: 'Guntur',
+                commodity: 'Paddy(Dhan)(Common)',
+                arrival_date: '26/11/2026',
+                min_price: '2300',
+                modal_price: '2420',
+                max_price: '2550',
+              },
+            ],
+          }),
+          { status: 200 }
+        ),
+    });
+    const agent = new MandiMitraAgent({ mandiProvider, mspProvider });
+
+    const out = await agent.confirmAndEvaluate({
+      confirmed: true,
+      language: 'en',
+      state: 'Andhra Pradesh',
+      district: 'Guntur',
+      transaction: {
+        crop: 'Paddy',
+        quantity: 20,
+        quantityUnit: 'quintal',
+        offerPrice: 2300,
+        priceUnit: 'per_quintal',
+      },
+    });
+
+    // Offer ₹2,300/qtl vs MSP ₹2,441/qtl => -₹141/qtl below MSP
+    expect(out.analysis.mspComparison.mspPerQuintal).toBe(2441);
+    expect(out.analysis.mspComparison.differenceGrossPerQuintal).toBe(-141);
+    expect(out.analysis.mspComparison.differenceNetPerQuintal).toBe(-141);
+    expect(out.analysis.mspComparison.status).toBe('CACHED');
+    // Difference should be negative => below MSP
+    expect(out.analysis.mspComparison.differenceNetPerQuintal < 0).toBe(true);
+  });
+
+  it('computes MSP comparison for offer at MSP', async () => {
+    const now = Date.UTC(2026, 10, 26, 12, 0, 0);
+    const mspProvider = new JsonMspProvider({ mspFilePath: MSP_JSON_PATH, nowFn: () => now });
+    const mandiProvider = new AgmarknetMandiPriceProvider({
+      apiKey: 'k',
+      nowFn: () => now,
+      fetchFn: async () =>
+        new Response(
+          JSON.stringify({
+            records: [
+              {
+                state: 'Andhra Pradesh',
+                district: 'Guntur',
+                market: 'Guntur',
+                commodity: 'Paddy(Dhan)(Common)',
+                arrival_date: '26/11/2026',
+                min_price: '2441',
+                modal_price: '2441',
+                max_price: '2441',
+              },
+            ],
+          }),
+          { status: 200 }
+        ),
+    });
+    const agent = new MandiMitraAgent({ mandiProvider, mspProvider });
+
+    const out = await agent.confirmAndEvaluate({
+      confirmed: true,
+      language: 'en',
+      state: 'Andhra Pradesh',
+      district: 'Guntur',
+      transaction: {
+        crop: 'Paddy',
+        quantity: 20,
+        quantityUnit: 'quintal',
+        offerPrice: 2441,
+        priceUnit: 'per_quintal',
+      },
+    });
+
+    // Offer ₹2,441/qtl vs MSP ₹2,441/qtl => 0 difference at MSP
+    expect(out.analysis.mspComparison.mspPerQuintal).toBe(2441);
+    expect(out.analysis.mspComparison.differenceGrossPerQuintal).toBe(0);
+    expect(out.analysis.mspComparison.differenceNetPerQuintal).toBe(0);
+    expect(out.analysis.mspComparison.status).toBe('CACHED');
+    // Difference should be zero => at MSP
+    expect(out.analysis.mspComparison.differenceNetPerQuintal).toBe(0);
+  });
+
+  it('computes MSP comparison for offer above MSP', async () => {
+    const now = Date.UTC(2026, 10, 26, 12, 0, 0);
+    const mspProvider = new JsonMspProvider({ mspFilePath: MSP_JSON_PATH, nowFn: () => now });
+    const mandiProvider = new AgmarknetMandiPriceProvider({
+      apiKey: 'k',
+      nowFn: () => now,
+      fetchFn: async () =>
+        new Response(
+          JSON.stringify({
+            records: [
+              {
+                state: 'Andhra Pradesh',
+                district: 'Guntur',
+                market: 'Guntur',
+                commodity: 'Paddy(Dhan)(Common)',
+                arrival_date: '26/11/2026',
+                min_price: '2500',
+                modal_price: '2550',
+                max_price: '2600',
+              },
+            ],
+          }),
+          { status: 200 }
+        ),
+    });
+    const agent = new MandiMitraAgent({ mandiProvider, mspProvider });
+
+    const out = await agent.confirmAndEvaluate({
+      confirmed: true,
+      language: 'en',
+      state: 'Andhra Pradesh',
+      district: 'Guntur',
+      transaction: {
+        crop: 'Paddy',
+        quantity: 20,
+        quantityUnit: 'quintal',
+        offerPrice: 2500,
+        priceUnit: 'per_quintal',
+      },
+    });
+
+    // Offer ₹2,500/qtl vs MSP ₹2,441/qtl => +₹59/qtl above MSP
+    expect(out.analysis.mspComparison.mspPerQuintal).toBe(2441);
+    expect(out.analysis.mspComparison.differenceGrossPerQuintal).toBe(59);
+    expect(out.analysis.mspComparison.differenceNetPerQuintal).toBe(59);
+    expect(out.analysis.mspComparison.status).toBe('CACHED');
+    // Difference should be positive => above MSP
+    expect(out.analysis.mspComparison.differenceNetPerQuintal > 0).toBe(true);
+  });
 });

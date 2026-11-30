@@ -275,9 +275,28 @@ export const ResultsCard: React.FC<ResultsCardProps> = ({
               {msp.season && <div className="font-medium text-ink-soft">Season: {msp.season}</div>}
               {analysis.mspComparison.differenceNetPerQuintal !== null && (
                 <div className="font-semibold">
-                  Your net offer vs MSP:{' '}
                   {analysis.mspComparison.differenceNetPerQuintal >= 0 ? '+' : ''}₹
                   {analysis.mspComparison.differenceNetPerQuintal}/qtl
+                </div>
+              )}
+              {analysis.mspComparison.differenceNetPerQuintal !== null && analysis.mspComparison.differenceNetPerQuintal < 0 && (
+                <div className="font-semibold text-error-ink">
+                  BELOW MSP
+                </div>
+              )}
+              {analysis.mspComparison.differenceNetPerQuintal !== null && analysis.mspComparison.differenceNetPerQuintal === 0 && (
+                <div className="font-semibold text-success-ink">
+                  AT MSP
+                </div>
+              )}
+              {analysis.mspComparison.differenceNetPerQuintal !== null && analysis.mspComparison.differenceNetPerQuintal > 0 && (
+                <div className="font-semibold text-caution-ink">
+                  ABOVE MSP
+                </div>
+              )}
+              {analysis.mspComparison.differenceNetPerQuintal === null && (
+                <div className="font-semibold text-warning-ink">
+                  MSP UNAVAILABLE
                 </div>
               )}
               {msp.msp.sourceUrl && (

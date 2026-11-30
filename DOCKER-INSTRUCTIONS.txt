@@ -1,4 +1,4 @@
-MandiMitra AI Docker Setup Instructions
+AGROVIA Docker Setup Instructions
 
 1. OPEN DOCKER DESKTOP
    - Click the Windows Start button
@@ -22,7 +22,7 @@ MandiMitra AI Docker Setup Instructions
 4. ACCESS THE APPLICATION
    - Open your web browser
    - Go to: http://localhost:8080
-   - The MandiMitra AI interface should load
+   - The AGROVIA interface should load
    - Try the Voice tab to see the new holographic interface
 
 5. TO VIEW LOGS (optional)

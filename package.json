@@ -2,7 +2,7 @@
   "name": "mandimitra-ai",
   "version": "0.1.0",
   "private": true,
-  "description": "MandiMitra AI - Every Farmer's Voice. Every Fair Price.",
+  "description": "AGROVIA - Every Farmer's Voice. Every Fair Price.",
   "type": "module",
   "workspaces": [
     "shared",

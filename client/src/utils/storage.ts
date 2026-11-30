@@ -86,8 +86,24 @@ export async function loadHistoryAsync(): Promise<HistoryItem[]> {
   return loadHistory();
 }
 
+function historyItemKey(item: HistoryItem): string {
+  const { evaluation } = item;
+  const { calculation } = evaluation;
+  // Unique key: crop + quantity + offer price per quintal
+  return `${calculation.crop.trim().toLowerCase()}|${calculation.inputQuantity}|${Number(String(calculation.effectivePricePerQuintal ?? 0).replace(/,/g, ''))}`;
+}
+
 export function saveHistory(items: HistoryItem[]): void {
-  const trimmed = items.slice(0, 50);
+  // Remove duplicates based on transaction identity (crop + quantity + price)
+  const seen = new Set<string>();
+  const uniqueItems = items.filter((item) => {
+    const key = historyItemKey(item);
+    if (seen.has(key)) return false;
+    seen.add(key);
+    return true;
+  });
+  // Keep last 50 unique items
+  const trimmed = uniqueItems.slice(0, 50);
   try {
     window.localStorage.setItem(HISTORY_KEY, JSON.stringify(trimmed));
   } catch {

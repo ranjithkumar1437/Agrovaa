@@ -1364,10 +1364,29 @@ export const App: React.FC<AppProps> = ({ sttAdapter, ttsAdapter, initialScreen 
         ) : (
           <div className="space-y-2">
             {history.slice(0, 3).map((item) => {
-              const belowMsp = item.evaluation.analysis.mspComparison.differenceNetPerQuintal !== null && item.evaluation.analysis.mspComparison.differenceNetPerQuintal < 0;
+              const diff = item.evaluation.analysis.mspComparison.differenceNetPerQuintal;
+              const belowMsp = diff !== null && diff < 0;
+              const atMsp = diff !== null && diff === 0;
+              const aboveMsp = diff !== null && diff > 0;
+              const mspUnavailable = diff === null;
+              let label = '';
+              let bgClass = '';
+              if (belowMsp) {
+                label = 'BELOW MSP';
+                bgClass = 'bg-error-bg border-error/20 text-error-ink';
+              } else if (atMsp) {
+                label = 'AT MSP';
+                bgClass = 'bg-success-bg border-success/20 text-success-ink';
+              } else if (aboveMsp) {
+                label = 'ABOVE MSP';
+                bgClass = 'bg-caution-bg border-caution/20 text-caution-ink';
+              } else if (mspUnavailable) {
+                label = 'MSP UNAVAILABLE';
+                bgClass = 'bg-warning-bg border-warning/20 text-warning-ink';
+              }
               return (
-                <div key={item.id} className={`rounded-xl px-3 py-2 text-xs border ${belowMsp ? 'bg-error-bg border-error/20 text-error-ink' : 'bg-success-bg border-success/20 text-success-ink'}`}>
-                  <span className="font-bold">{belowMsp ? 'Below MSP: ' : 'At/above MSP: '}</span>
+                <div key={item.id} className={`rounded-xl px-3 py-2 text-xs border ${bgClass}`}>
+                  <span className="font-bold">{label}</span>
                   {item.evaluation.calculation.crop} ₹{item.evaluation.calculation.netPaymentFormatted}
                 </div>
               );
